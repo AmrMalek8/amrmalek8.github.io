@@ -51,5 +51,5 @@ This page collects the data structures and algorithms I implemented in **C++** i
 ---
 
 ## 💡 My favorite lab
-
+love
 *Write 2–3 sentences: which lab did you like most, what was hard, and what did you learn?*
